@@ -12,7 +12,9 @@ let package = Package(
             targets: ["STPluginNeon"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/krzyzanowskim/STTextView", from: "2.2.2"),
+        // Fork of 2.3.10 carrying the all-fragments content-width fix
+        // (codenotes-fixes branch); the app pins the same revision.
+        .package(url: "https://github.com/casperriboe/STTextView", revision: "448b9c5b743d294a99f29e89a789e4fa0ae71160"),
         .package(url: "https://github.com/kylemacomber/Neon", revision: "ce8d252"),
         .package(url: "https://github.com/ChimeHQ/SwiftTreeSitter", from: "0.9.0")
     ],
